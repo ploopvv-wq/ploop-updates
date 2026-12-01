@@ -57,18 +57,18 @@
       "date": "2026-11-25T17:17:09.627Z"
     },
     "VILLAGE": {
-      "version": "3.1.4",
-      "url": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.4/PLOOP_VILLAGE-3.1.4.zxp",
-      "sha256": "35cc384e28e4ca7386e71a5083a4cba39cb95aa869d444b753a9be6fe5d6afc9",
-      "size": 584910,
+      "version": "3.1.5",
+      "url": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.5/PLOOP_VILLAGE-3.1.5.zxp",
+      "sha256": "a7a317da2311f7176d69ea399341289d11c93fc5ad4f0baf7f206297d084791d",
+      "size": 585292,
       "signed": true,
-      "sig": "Pte9jTdWf0AdbLBD739MWgEK6WzMsYK11RW4uha0DtYnnPCE/OltewAttLC3/tQfnzAVHNB+eY2iw+Nm9r9lOkTv9mnTojClLHgvFFa6XMTaCklMEY5mTBDrkoUW1Ye2IIDntliflJGT36j+EeG/ZmAzWKUYsoGCCxKcNnEtBTbd0l9RcmoGgX8Pf0tWsIKn/FrmJ9mdYbzElLCnQbPiv8hwQ0Ka7eEQDpCFM1c+QzkM0vojKTi0YPpt4Hn0syt0Ngb100q2ZNO3mBD+FxWMQvUm6SJx6L5tf06qZT8s2CiGB0XUz3X3ffhldLhknd5PdsT7hwFGS+UDkTZ422n4Lw==",
-      "zip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.4/PLOOP_VILLAGE-3.1.4.zip",
-      "zipSha256": "f9043c46011a3082a4e76a1d4c8463cd0bbc9b90cb9e9cca97eb713bd52b0abe",
-      "install": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.4/PLOOP_VILLAGE-3.1.4.zxp",
-      "installZip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.4/PLOOP_VILLAGE-3.1.4-install.zip",
-      "notes": "베타: 선착순 40명, 베타 기간 12/14까지 (신청은 다 차면 마감)",
-      "date": "2026-12-01T02:32:55.673Z"
+      "sig": "bl0enI5GGMUW0dJ7CZglwXAguHtF1CFoMWrt9ybbLFn4G0CauoQTfI6AGlOjBG1bIEE/2KU/Nc7OlIwAyTsPKASV1sj2WT9EwqPG99IbRTDyi4vuZP7uwLcnQ1wpxD6YPmWXl+8uh0BIrwHxdlA2Q5QqnUjFlopF1IciO+fz70MqT+a2nL0PPhcge0jZbzg06hN3CvbqmXYm+u940esR0nSyKF3/txFPNe5SzD7RmRuPcPD3HGAKELOTWfIAD7IqMWqgXz+iKhGFCNH9n1QkTfdHCSyR8ZDKku3n5onL7kqMDU9ilM4VWaydhpl2QI3UOgvB4Hn+PF84U+nFoz7x8A==",
+      "zip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.5/PLOOP_VILLAGE-3.1.5.zip",
+      "zipSha256": "4eba99a2dadb1262dd17e998743649d252f1dc48aa222f43fa4231ad92ad3eef",
+      "install": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.5/PLOOP_VILLAGE-3.1.5.zxp",
+      "installZip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.5/PLOOP_VILLAGE-3.1.5-install.zip",
+      "notes": "BEAUTY 베타 배포: 자동 업데이트에 추가 (패널 + 맥 보정 엔진 2.2.0)",
+      "date": "2026-12-01T02:40:06.402Z"
     },
     "COLOR": {
       "version": "3.0.3",
@@ -125,7 +125,21 @@
       "installZip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/retouch-v0.9.0/PLOOP_RETOUCH-0.9.0-install.zip",
       "notes": "RETOUCH 0.9.0: 얼굴·몸매 보정 새 플러그인 (사람 찾기 → 미리보기 → 보정 영상 타임라인에)",
       "date": "2026-11-26T05:09:13.117Z"
+    },
+    "BEAUTY": {
+      "version": "2.2.0",
+      "url": "https://github.com/ploopvv-wq/ploop-updates/releases/download/beauty-v2.2.0/PLOOP_BEAUTY-2.2.0.zxp",
+      "sha256": "56eeffb5b66a7cea7235742334f4a27678537061d785954ef19c48439c93312b",
+      "size": 11732724,
+      "signed": true,
+      "sig": "z06zHoRIONPIxMI9hyAxs/HkKka3saAFhncOYnaQxE23qoGmtsNjaIOCZXBN4luaXwIlSy64CVViV/6Iewy4UUsjEs8FxbnBSjAAh01s3hhoXTUzDr0AJsptKqH2eaqehVh/srDrbZVIl/azhDYm5iazKv3WV+or7WARZAnd12/U80tu+L19HiYzDRsKRyhoHqpHPLZberKCY61YKZJqcZaNLcUE+DX+W6fkbOKVf9QGRxnChpJLIBKbwEKwGU1E7XaynWEy8H90hZBdcWWkwmig1DN0t6J3c4k+MU4NsMivqreIsqQDNy6K6oC5+Q/QXIDOSQMn6Tpou8Pn+ym4sw==",
+      "zip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/beauty-v2.2.0/PLOOP_BEAUTY-2.2.0.zip",
+      "zipSha256": "8b48c5f3a7992138d71b7b90cca7863e1933c19984dfbe4980c9382b23284e45",
+      "install": "https://github.com/ploopvv-wq/ploop-updates/releases/download/beauty-v2.2.0/PLOOP_BEAUTY-2.2.0.zxp",
+      "installZip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/beauty-v2.2.0/PLOOP_BEAUTY-2.2.0-install.zip",
+      "notes": "BEAUTY 베타 배포: 자동 업데이트에 추가 (패널 + 맥 보정 엔진 2.2.0)\nBEAUTY: 미리보기용 예시 얼굴 이름을 '사람 N'으로 맞춤\nBEAUTY 2.2.0: 패널 새 디자인 (사람 중심 2단 + 얼굴 지도 요약)\nBEAUTY 2.1.0: 옆얼굴 윤곽 모델(jaw.pnet) — 점 없는 옆얼굴도 갸름하게\nBEAUTY 2.0.9: 옆모습도 얼굴 점(478) 찍기, 옆모습 갸름하게·작은 얼굴, 찢어짐 방지\nBEAUTY 2.0.8: 얼굴 자리 표시 PLOOP 스타일 (뷰파인더 모서리, 윤곽 점선+핵심 점, 몸 관절선)\nBEAUTY 2.0.7: 클립 고를 때 값까지 다시 쓰던 문제 수정(rev만 전송), 값이 0인 클립도 고른 직후 얼굴 찾기, 대상 확인 0.8초\nBEAUTY 2.0.6: 몸매 탭(팔뚝·허리·다리), 클립 바뀌면 사람 목록 비우기, 얼굴 자리 표시 버그, 엔진 자동 교체 준비\nBEAUTY 2.0.5: 직전값 되돌리기 + 초기화 버튼 분리, 사람 표시 빠르게(0.2초 확인)·깜빡임 방지\nBEAUTY 2.0.4: 숫자 손잡이 슬라이더, 항목별 되돌리기 버튼\nBEAUTY 2.0.3: 단계별 시간 기록 수정, 조각 살펴보기 횟수 절반\nBEAUTY 2.0.3: 믿음 계산에서 점수 비중 낮춤 (옆모습 보정 유지)",
+      "date": "2026-12-01T02:40:06.402Z"
     }
   },
-  "updated": "2026-12-01T02:32:55.673Z"
+  "updated": "2026-12-01T02:40:06.402Z"
 }
