@@ -57,18 +57,18 @@
       "date": "2026-11-25T17:17:09.627Z"
     },
     "VILLAGE": {
-      "version": "3.1.3",
-      "url": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.3/PLOOP_VILLAGE-3.1.3.zxp",
-      "sha256": "770f4d9b7b1c6f5465f96a2a1aeb2165bcdd3d4f209d88eecec7f4cf3294a613",
-      "size": 584934,
+      "version": "3.1.4",
+      "url": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.4/PLOOP_VILLAGE-3.1.4.zxp",
+      "sha256": "35cc384e28e4ca7386e71a5083a4cba39cb95aa869d444b753a9be6fe5d6afc9",
+      "size": 584910,
       "signed": true,
-      "sig": "KN63z3ef5q5hxkP2jhTh+vUjl9ycHiibXLnDby0r0ttHvzLKqLzik5H2OMFU3XY0Nrd6t5XYUVWOMYgVjUwUOeXtWIyHfmCG4EjdcSLzgE7mV/igh4gVRlsnTZ+zVvzp2iydHmJrC3y22e7jMw/PY80o559RH4MAOByzBdTlA7UdoWrYRnxZnCaiaVIJvFC+8BnnyETCnAS5at6s3OW9KbqyDl7kQQmh2pEhG/6KHaXmMbeyD0+oeTTZeM61Dp5lhylZNt2xGdANrKuKGIy0TaIqpp6q1GoXnkpE+l/LJkYXREe1SC00Jqk9x9VX2nEB//OyLGewNs5qLESElx2hdw==",
-      "zip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.3/PLOOP_VILLAGE-3.1.3.zip",
-      "zipSha256": "2749f483128a6d2c42a9211448a33a0f3174ba033af3cd77a2f632bf54b582f9",
-      "install": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.3/PLOOP_VILLAGE-3.1.3.zxp",
-      "installZip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.3/PLOOP_VILLAGE-3.1.3-install.zip",
-      "notes": "마을: 공지 목록만 열어도·직접 쓴 공지도 '본 공지'로 처리돼서 플러그인 패널 알림이 안 뜨던 문제 고침 (하나씩 열어 볼 때만 본 걸로)",
-      "date": "2026-11-26T14:50:13.616Z"
+      "sig": "Pte9jTdWf0AdbLBD739MWgEK6WzMsYK11RW4uha0DtYnnPCE/OltewAttLC3/tQfnzAVHNB+eY2iw+Nm9r9lOkTv9mnTojClLHgvFFa6XMTaCklMEY5mTBDrkoUW1Ye2IIDntliflJGT36j+EeG/ZmAzWKUYsoGCCxKcNnEtBTbd0l9RcmoGgX8Pf0tWsIKn/FrmJ9mdYbzElLCnQbPiv8hwQ0Ka7eEQDpCFM1c+QzkM0vojKTi0YPpt4Hn0syt0Ngb100q2ZNO3mBD+FxWMQvUm6SJx6L5tf06qZT8s2CiGB0XUz3X3ffhldLhknd5PdsT7hwFGS+UDkTZ422n4Lw==",
+      "zip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.4/PLOOP_VILLAGE-3.1.4.zip",
+      "zipSha256": "f9043c46011a3082a4e76a1d4c8463cd0bbc9b90cb9e9cca97eb713bd52b0abe",
+      "install": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.4/PLOOP_VILLAGE-3.1.4.zxp",
+      "installZip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/village-v3.1.4/PLOOP_VILLAGE-3.1.4-install.zip",
+      "notes": "베타: 선착순 40명, 베타 기간 12/14까지 (신청은 다 차면 마감)",
+      "date": "2026-12-01T02:32:55.673Z"
     },
     "COLOR": {
       "version": "3.0.3",
@@ -127,5 +127,5 @@
       "date": "2026-11-26T05:09:13.117Z"
     }
   },
-  "updated": "2026-11-26T14:50:13.616Z"
+  "updated": "2026-12-01T02:32:55.673Z"
 }
