@@ -1,18 +1,18 @@
 {
   "plugins": {
     "WAVELOCK": {
-      "version": "3.0.3",
-      "url": "https://github.com/ploopvv-wq/ploop-updates/releases/download/wavelock-v3.0.3/PLOOP_WAVELOCK-3.0.3.zxp",
-      "sha256": "fcd4c36f26293236490864096ee122b0cf20280bcb4ba1e930f9dc64663cd5a3",
-      "size": 161534,
+      "version": "3.1.0",
+      "url": "https://github.com/ploopvv-wq/ploop-updates/releases/download/wavelock-v3.1.0/PLOOP_WAVELOCK-3.1.0.zxp",
+      "sha256": "4d92b57ca74813cbfae3b3dff9efeec106e128c90dedbbb1e189582b88dfc244",
+      "size": 189385,
       "signed": true,
-      "sig": "u+kit/QcqNH0/Ixf6ssPRJTGPJigm++J9Cp5b8mBOzNzCB/MW868Rxuj03fA23M5JmaJj96+ETROJiQ9DozKhqjJtFcZ6V9NjzwTqm0qEHNOcrrCg8G/dSxrvgj/eg/4PlH3M951FfyjC4nblCuTjUQ7bXGUL4jKq6/c0l7RmrTFF/12bPWwpO06PrFLxQiYXDS2pXbZZEl2EJjhugNq+x8dO4dTONgPZffMhbSlZCMY9PkFchL4L4W0t/120fwlc46L3udD4fEygXMHBDwEcE/2qJsZHrITlyEEGRYx7Qp/yaZZdayQfUipcOn43AQkOn2YKgPFS9eQmZjz4JGEAA==",
-      "zip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/wavelock-v3.0.3/PLOOP_WAVELOCK-3.0.3.zip",
-      "zipSha256": "b75547296a1e31bbf59a8758d2a4f2ec9992ffcbe7069646950cbc05886cd711",
-      "install": "https://github.com/ploopvv-wq/ploop-updates/releases/download/wavelock-v3.0.3/PLOOP_WAVELOCK-3.0.3.zxp",
-      "installZip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/wavelock-v3.0.3/PLOOP_WAVELOCK-3.0.3-install.zip",
-      "notes": "가볍게: 패널에서 손을 떼면 그리기 줄이기 + 프리미어 확인 겹치지 않게",
-      "date": "2026-11-25T17:17:09.627Z"
+      "sig": "BXsq99DOxq4/tPeus9R4A8udOLXSz/rpThb+c3Q+8vyDCxJ2/Gy5Kp1QgISG3J49ctYLpDNPUbRgUKBlI7IMIdfofvxIcRtIVNB9N77pfPsfUTH0y6TvBl5sosNe0bW8xd93wJX9T+IfZgpn7jPbN67SktoFpLDuGer7wysR1ozmYV153/qaNlHG2fp5mhaYf3FwVRF1wWTT2BSFdNU45WstZz9Gr6xv9Z9bmbAX5s+etZD161udQAxSZ3NzlXO6UUYcr5vMxE7UroRUJyHLSL8lLhp44dRwMIQCKUQKiGaHCAMPb7a59grtRO9nrWojHEIHxnriwh2xHkjW0q9FhA==",
+      "zip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/wavelock-v3.1.0/PLOOP_WAVELOCK-3.1.0.zip",
+      "zipSha256": "881d31abfc7153405bdce930b711ce0e47b08b54843cb89ac836bbadc194a6b4",
+      "install": "https://github.com/ploopvv-wq/ploop-updates/releases/download/wavelock-v3.1.0/PLOOP_WAVELOCK-3.1.0.zxp",
+      "installZip": "https://github.com/ploopvv-wq/ploop-updates/releases/download/wavelock-v3.1.0/PLOOP_WAVELOCK-3.1.0-install.zip",
+      "notes": "싱크를 새로 만들었어요: 30분 넘는 클립도 빠지지 않고 끝까지 맞고, 소니 캠은 촬영 시각을 프레임까지 읽어 맞춰요",
+      "date": "2026-12-23T09:39:25.300Z"
     },
     "CHECK": {
       "version": "3.0.3",
@@ -141,5 +141,5 @@
       "date": "2026-12-01T02:40:06.402Z"
     }
   },
-  "updated": "2026-12-01T02:40:06.402Z"
+  "updated": "2026-12-23T09:39:25.300Z"
 }
